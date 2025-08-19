@@ -1,0 +1,1 @@
+CALL inserir_cliente('João Asafe', '535.498.789-03', 'Rua Aaasss, 56', '11997855428', '2000-03-01');
